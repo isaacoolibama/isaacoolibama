@@ -1,97 +1,87 @@
 <p align="center">
-<img alt="Isaac Oolibama — Analista de Sistemas" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:334155,100:38BDF8&height=180&section=header&text=Isaac%20Oolibama&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Analista%20de%20Sistemas%20%C2%B7%20ERP%20Sankhya%20%C2%B7%20Oracle%20%C2%B7%20Automa%C3%A7%C3%A3o&descAlignY=54&descSize=16" />
+  <img alt="Isaac Oolibama" src="https://capsule-render.vercel.app/api?type=waving&color=0:061525,45:0F2A43,100:22C55E&height=200&section=header&text=Isaac%20Oolibama&fontSize=42&fontColor=F1F5F9&animation=fadeIn&fontAlignY=35&desc=Analista%20de%20Sistemas%20%C2%B7%20ERP%20Sankhya%20%C2%B7%20Oracle%20%C2%B7%20Automa%C3%A7%C3%A3o&descAlignY=55&descSize=15" />
 </p>
 
 <p align="center">
-<a href="https://isaacoolibama.github.io"><img alt="Portfólio" src="https://img.shields.io/badge/Portfólio-0f172a?style=flat-square&logo=vercel&logoColor=38BDF8" /></a>
-<a href="https://linkedin.com/in/isaacoolibama"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:isaacors@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-<img alt="Localização: Açailândia, MA" src="https://img.shields.io/badge/Açailândia,_MA-1E293B?style=flat-square&logo=googlemaps&logoColor=38BDF8" />
+  <a href="https://isaacoolibama.github.io"><img alt="Portfólio" src="https://img.shields.io/badge/Portfólio-061525?style=for-the-badge&logo=github&logoColor=22C55E" /></a>
+  <a href="https://linkedin.com/in/isaacoolibama"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:isaacors@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/Email-22C55E?style=for-the-badge&logo=gmail&logoColor=061525" /></a>
+  <img alt="Açailândia, MA" src="https://img.shields.io/badge/Açailândia%2C%20MA-0F2A43?style=for-the-badge&logo=googlemaps&logoColor=86EFAC" />
 </p>
 
-**Gestor de TI** por formação, com base em **Administração de Empresas**, possuo Pós-Graduação em Ciência de Dados & AI, Engenharia de Dados, e MBA em Gestão Estratégica de TI, atuo como **Analista de Sistemas** a frente do setor de tecnologia, na melhoria continua de processos internos e externos da organização com parceiros, amigos e clientes.
-
-Também sou **professor-conteudista** no Bacharelado em Sistemas de Informação (EaD), onde escrevo material didático e produzo video-aulas contribuindo com o desenvolvimento de alunos do ensino superior.
+<p align="center">
+  <b>By AgitCode</b> · tecnologia com propósito estratégico<br/>
+  <sub>Do backend Oracle ao processo que a operação sente no dia a dia.</sub>
+</p>
 
 ---
 
-## 🏭 Projetos aplicáveis em produção
+### Quem sou
 
-Alguns resultados:
+Gestor de TI por formação, com base em Administração e pós em Ciência de Dados & IA, Engenharia de Dados e MBA em Gestão Estratégica de TI. Atuo como **Analista de Sistemas** à frente da tecnologia: processos internos, integrações com parceiros e sistemas que já rodam em produção.
+
+Também sou **professor-conteudista** no Bacharelado em Sistemas de Informação (EaD) — material didático e videoaulas para o ensino superior.
+
+---
+
+### Em produção — resultados
 
 | Entrega | Resultado |
 |---|---|
-| Otimização de procedure de produção (Oracle) | De **8+ min com timeout** para **34 s** via indexação |
-| Automação de reajuste salarial coletivo | **~1500 colaboradores** processados via API Sankhya (Python) |
-| Tuning de JVM (WildFly / OCI) | Heap de 24 GB → 12 GB, eliminação de pressão de swap |
-| Expansão de campos fiscais (LC 214/2025) | **~70 tabelas** alteradas em produção com rollback validado |
-| Triggers, procedures, functions | Detecção, investigação e melhorias das regras de negócio através de PL/SQL |
+| Procedure de produção (Oracle) | De **8+ min com timeout** para **34 s** |
+| Reajuste salarial coletivo | **~1.500 colaboradores** via API Sankhya |
+| Tuning JVM (WildFly / OCI) | Heap **24 GB → 12 GB**, sem pressão de swap |
+| Campos fiscais (LC 214/2025) | **~70 tabelas** em produção, com rollback validado |
+| PL/SQL de negócio | Triggers, procedures e functions sob investigação contínua |
 
 ---
 
-## 🚀 Estudos de caso
-
-> A maior parte do que desenvolvo é software interno entrega direta em produção.
-> Estes quatro repositórios abrem a **arquitetura e as decisões técnicas** de sistemas que estão
-> rodando em produção hoje — sem o código proprietário.
+### No ar
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📄 [NFS-e Sync — Sankhya ERP](https://github.com/isaacoolibama/sankhya-nfse-sync-case-study)
+#### [Navegador SNK](https://github.com/isaacoolibama/navegador-snk)
 
-Módulo Java implantado dentro do ERP que sincroniza NFS-e do **Portal Nacional** via mTLS
-com certificado ICP-Brasil, detecta cancelamentos por duas origens independentes e gera o DANFSe.
+App desktop (Windows e Linux) para bases Sankhya: guias, login automático, Web Connection e atualização pelo GitHub. **By AgitCode.**
 
-`Java 8` `Maven shade` `Oracle` `WildFly` `Quartz` `mTLS` `openhtmltopdf`
+`Electron` `TypeScript` `safeStorage`
 
-**Destaques:** fat JAR com *relocation* para conviver com o classloader do WildFly · sincronização
-em 3 fases com paralelismo escalonado · `LOCK TABLE` + `INSERT WHERE NOT EXISTS` contra corrida ·
-cadeia de fallback do DANFSe.
+[Repositório](https://github.com/isaacoolibama/navegador-snk) · [Portfólio](https://isaacoolibama.github.io/#projetos)
 
 </td>
 <td width="50%" valign="top">
 
-### 💰 [Reajuste Salarial em Massa](https://github.com/isaacoolibama/reajuste-salarial-case-study)
+#### [Painel de Gestão de TI](https://isaacoolibama.github.io/demos/gestao-ti/)
 
-App desktop que aplica o reajuste coletivo de **todos os colaboradores** no Sankhya Om,
-com conferência antes de gravar e auditoria depois.
+Add-on Sankhya: Kanban de demandas, documentação técnica e cofre de acessos que alerta quando alguém desligado ainda tem conta ativa.
 
-`Tauri` `Rust` `Python 3.12` `Sankhya Om`
+`Java 8` `Oracle` `Sankhya`
 
-**Destaques:** quem calcula é o servidor — zero aritmética local no caminho crítico, zero
-divergência de arredondamento · das 5 etapas, só uma escreve · lançamentos avulsos geram
-`.sql` para revisão humana em vez de `INSERT` direto.
+[Demo ao vivo](https://isaacoolibama.github.io/demos/gestao-ti/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ⏱️ [Ponto Eletrônico — Confronto Operacional](https://github.com/isaacoolibama/pontotel-checkin-case-study)
+#### [Resistência — Hub de Liderança](https://conferencia-resistencia.vercel.app/)
 
-App desktop que consolida duas fontes de verdade sobre a mesma pessoa — sistema de ponto e
-ERP — e entrega o confronto por data em tela e em Excel.
+Plataforma com **111 dias** de conteúdo em quatro ciclos: leitura do dia, trilha instrumental e cartão para stories.
 
-`Java 17` `Spring Boot 3.5` `React 18` `TypeScript` `Electron 31` `SQLite`
+`Next.js` `React` `TypeScript` `Vercel`
 
-**Destaques:** backend Spring Boot dentro do app desktop, servindo em loopback · cache SQLite
-para operação parcial e recálculo rápido · sessão do próprio usuário, revalidada por ação.
+[Abrir](https://conferencia-resistencia.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
-### 📡 [Monitoramento e Alertas Multicanal](https://github.com/isaacoolibama/monitoramento-alertas-case-study)
+#### [Portfólio](https://isaacoolibama.github.io/)
 
-Stack de monitoramento em Docker que distribui alertas por dois canais independentes e
-renova certificados automaticamente.
+Currículo online, cases e demos — identidade AgitCode.
 
-`Node.js 22` `Docker Compose` `Uptime Kuma` `whatsapp-web.js` `Discord Gateway` `Nginx`
-
-**Destaques:** WhatsApp sem serviço externo (Puppeteer no container) · o bot reporta o próprio
-estado no canal que não caiu · alerta por transição de estado, não por checagem · `certificate has
-expired` detectado e renovado via SSH.
+[isaacoolibama.github.io](https://isaacoolibama.github.io/)
 
 </td>
 </tr>
@@ -99,8 +89,9 @@ expired` detectado e renovado via SSH.
 
 ---
 
-## 🌐 No ar
+### Estudos de caso (arquitetura aberta)
 
+<<<<<<< HEAD
 ### 🧭 [Navegador SNK](https://github.com/isaacoolibama/navegador-snk) · v1.2.0
 
 App desktop gratuito (Windows e Linux) que reúne as **bases Sankhya** em guias, com login
@@ -115,173 +106,145 @@ overflow de guias · senhas no cofre do sistema · AppImage e instalador NSIS.
 [repositório](https://github.com/isaacoolibama/navegador-snk)
 
 ### ⛰️ [Resistência — Hub de Liderança](https://conferencia-resistencia.vercel.app/)
+=======
+> A maior parte do que entrego é software interno. Estes repositórios mostram **decisões técnicas** de sistemas em produção — sem o código proprietário.
+>>>>>>> 1114d44 (Alinha o profile à marca AgitCode e destaca o que está no ar.)
 
-Plataforma devocional de uma conferência, com **111 dias de conteúdo** distribuídos em quatro
-ciclos mensais. A equipe caminha junto: cada dia abre a leitura do dia, com trilha instrumental
-própria e um cartão pronto para compartilhar nos stories.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`Next.js 16` `React 19` `TypeScript` `Tailwind 4` `Framer Motion` `Vercel`
+#### [NFS-e Sync — Sankhya](https://github.com/isaacoolibama/sankhya-nfse-sync-case-study)
 
-**Destaques:** conteúdo `server-only`, com o mês futuro bloqueado tanto pela aba quanto pela URL
-direta · imagem de story 1080×1920 gerada sob demanda com `ImageResponse` · player instrumental
-sem vídeo, criado apenas após o consentimento de mídia externa e com retomada por faixa ·
-sem contas, sem formulários e sem analytics, com CSP e headers definidos no `next.config.ts`.
+Sincroniza NFS-e do Portal Nacional via mTLS (ICP-Brasil), detecta cancelamentos e gera DANFSe.
 
-🔗 **[conferencia-resistencia.vercel.app](https://conferencia-resistencia.vercel.app/)** · repositório privado
+`Java 8` `Oracle` `WildFly` `Quartz` `mTLS`
 
-### 🗂️ [Painel de Gestão de TI — Add-on Sankhya](https://isaacoolibama.github.io/demos/gestao-ti/)
+</td>
+<td width="50%" valign="top">
 
-Add-on para o Sankhya Om que reúne o trabalho da equipe de TI em uma tela: **Kanban de
-demandas** em tempo real, **documentação técnica** com anexos e um **cofre de acessos** que
-avisa quando alguém desligado na folha ainda tem e-mail, pasta ou usuário ativo.
+#### [Reajuste Salarial em Massa](https://github.com/isaacoolibama/reajuste-salarial-case-study)
 
-`Java 8` `Sankhya Add-on Studio` `Oracle` `JavaScript` `HTML/CSS`
+Reajuste coletivo no Sankhya Om: conferência antes de gravar, auditoria depois. Quem calcula é o servidor.
 
-**Destaques:** senhas em AES-256-GCM, decifradas só no servidor e nunca em listagens ou logs ·
-presença dos colegas e controle de versão contra edição simultânea · integração com o cPanel
-da HostGator para criar caixas e redirecionamentos a partir do cofre · exclusão sempre lógica
-e histórico de cada demanda (criação, edição, movimentação e exclusão).
+`Tauri` `Rust` `Python` `Sankhya Om`
 
-🔗 **[Abrir a demonstração](https://isaacoolibama.github.io/demos/gestao-ti/)** · a tela real
-do add-on rodando no navegador com dados fictícios · repositório privado
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
----
+#### [Ponto Eletrônico](https://github.com/isaacoolibama/pontotel-checkin-case-study)
 
-## 🔒 Outros projetos privados
+Confronto ponto × ERP por data, em tela e Excel. Backend Spring dentro do desktop.
 
-<details open>
-<summary><b>Ecossistema Sankhya · NFS-e · fiscal</b></summary>
+`Java 17` `Spring Boot` `React` `Electron`
 
-<br/>
+</td>
+<td width="50%" valign="top">
 
-| Projeto | Descrição | Stack |
-|---|---|---|
-| **sankhya-xml-compras** | Lançamento de nota de compra a partir do Portal de XML, com padrões por parceiro. Tela própria sobre *view* Oracle espelhada, para contornar a limitação de botões de ação na tela nativa | `Java` `Oracle` `Sankhya` |
-| **emissao-nfse-portalnacional** | Biblioteca Python de emissão de NFS-e no Portal Nacional — DPS, assinatura XMLDSig, validação contra XSD oficiais, cancelamento, substituição, eventos e distribuição DF-e. Leiaute v1.01 | `Python 3.10+` `lxml` `cryptography` `httpx` |
-| **processador-nfse-portal-nacional-java** | CLI Spring Boot que consulta NFS-e por certificado digital, extrai XML via API SEFIN e gera DANFSe em PDF com mapa de rastreabilidade do lote | `Java 17` `Spring Boot` `mTLS` |
-| **integracao-pontotel-erp** | Integração Java para o ERP: consulta a API de ponto, processa movimentos por período, atualiza equipes e registra execução em tabelas de log | `Java 8` `JAPE/ModelCore` |
-| **notaspendentes-java** | Identifica e notifica sobre notas fiscais pendentes de ação no ERP | `Java` |
+#### [Monitoramento Multicanal](https://github.com/isaacoolibama/monitoramento-alertas-case-study)
 
-</details>
+Alertas por canais independentes e renovação automática de certificados.
 
-<details>
-<summary><b>Aplicações desktop corporativas</b></summary>
+`Node.js` `Docker` `WhatsApp` `Discord`
 
-<br/>
-
-| Projeto | Descrição | Stack |
-|---|---|---|
-| **documentos-trabalhistas-erp** | Plataforma híbrida (desktop + web) de gestão, versionamento e auditoria de documentos trabalhistas. Monorepo com API, worker de jobs e app | `Fastify` `TypeScript` `PostgreSQL 16` `Redis` `BullMQ` `Electron` `Docker` `PNPM Workspace` |
-| **gcp-gestao-compras-pagamentos** | Gestão do fluxo de compras e pagamentos por data e centro de resultado, com autenticação via ERP, anexos em armazenamento Samba e API própria como fonte oficial de dados | `Electron 35` `Next.js 15` `React 18` `TypeScript` `PostgreSQL` |
-| **automacao-financeira-erp** | Automação de lançamento de tarifas PIX e despesas de viagem no ERP, com auto-update embutido | `Next.js 14` `Electron 27` `TypeScript` |
-| **planejamento-estrategico-gerador-sql** | Processa planilhas de planejamento estratégico e gera o SQL de inserção validado; núcleo Python com interface desktop | `Tauri` `React` `Python` |
-| **holerite-processor** | Processamento em lote de holerites: OCR extrai os dados, divide o PDF por funcionário e renomeia com base no cadastro do ERP | `Python` `OCR` `tkinter` `PyInstaller` |
-| **cadastro-processos-detran** | Painel de cadastro e acompanhamento de processos veiculares, com importação de dados de CRLV-e por OCR | `Next.js 16` `React 19` `Electron` `tesseract.js` `pdfjs-dist` |
-
-</details>
-
-<details>
-<summary><b>Infraestrutura e plataformas</b></summary>
-
-<br/>
-
-| Projeto | Descrição | Stack |
-|---|---|---|
-| **helpdesk-whatsapp** | Helpdesk em que o colaborador abre chamado pelo WhatsApp e o analista atende por interface web, em tempo real, com protocolo rastreável e upload de mídia | `React` `Node.js` `PostgreSQL` `WebSockets` `JWT` `Docker` |
-| **monitor-erp** | Stack de monitoramento e alertas multicanal — [estudo de caso acima](https://github.com/isaacoolibama/monitoramento-alertas-case-study) | `Node.js 22` `Docker` `Uptime Kuma` |
-
-</details>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🌍 Projetos públicos
+### Projetos públicos
 
 | Projeto | Descrição |
 |---|---|
+<<<<<<< HEAD
 | [**navegador-snk**](https://github.com/isaacoolibama/navegador-snk) | Navegador de bases Sankhya com login automático — Electron, TypeScript, Windows e Linux |
 | [**WinLean**](https://github.com/isaacoolibama/WinLean) | Debloat, privacidade e performance para Windows 10/11. TUI em Rust (ratatui), rollback por *journal* JSON, PT/EN |
 | [**anydesk-reset**](https://github.com/isaacoolibama/anydesk-reset) | Ferramenta gratuita para resetar a identidade (ID) do AnyDesk no Windows |
 | [**system-info-tool**](https://github.com/isaacoolibama/system-info-tool) | Coleta de informações de sistema Windows em PowerShell |
+=======
+| [**navegador-snk**](https://github.com/isaacoolibama/navegador-snk) | Navegador de bases Sankhya com login automático — AgitCode |
+| [**WinLean**](https://github.com/isaacoolibama/WinLean) | Debloat, privacidade e performance no Windows 10/11 (Rust TUI) |
+| [**system-info-tool**](https://github.com/isaacoolibama/system-info-tool) | Coleta de informações de sistema Windows (PowerShell) |
+| [**anydesk-reset**](https://github.com/isaacoolibama/anydesk-reset) | Reset da identidade (ID) do AnyDesk no Windows |
+>>>>>>> 1114d44 (Alinha o profile à marca AgitCode e destaca o que está no ar.)
 | [**isaacoolibama.github.io**](https://github.com/isaacoolibama/isaacoolibama.github.io) | Portfólio e currículo |
 
-### 🎓 Projetos de formação (Oracle ONE · Alura)
+<details>
+<summary><b>Projetos privados (resumo)</b></summary>
 
-| Projeto | Descrição |
+<br/>
+
+| Área | Exemplos |
 |---|---|
-| [**literalura**](https://github.com/isaacoolibama/literalura) | Catálogo de livros via API Gutendex, com persistência em PostgreSQL — Java, Spring Boot |
-| [**forumhub**](https://github.com/isaacoolibama/forumhub) | API REST de fórum com autenticação JWT e Spring Security — Java, Spring Boot |
-| [**conversor-de-moedas**](https://github.com/isaacoolibama/conversor-de-moedas) | Conversor de moedas via linha de comando, com histórico das últimas conversões — Java |
-| [**gcp-quiz**](https://github.com/isaacoolibama/gcp-quiz) | Plataforma de quiz com painel administrativo em tempo real, usada em atividade de extensão — React, Firebase |
-| [**jogo-numero-secreto**](https://github.com/isaacoolibama/jogo-numero-secreto) | Jogo de adivinhação de número secreto — HTML, CSS, JavaScript |
-| [**amigo-secreto**](https://github.com/isaacoolibama/amigo-secreto) | Sorteio de amigo secreto — HTML, CSS |
+| Sankhya · fiscal · NFS-e | XML de compras, emissão Portal Nacional, DANFSe, integração ponto |
+| Desktop corporativo | Documentos trabalhistas, compras/pagamentos, holerites OCR, DETRAN |
+| Infra | Helpdesk WhatsApp, monitoramento ERP |
+
+Código-fonte sob conversa.
+
+</details>
+
+<details>
+<summary><b>Formação (Oracle ONE · Alura)</b></summary>
+
+<br/>
+
+| Projeto | Stack |
+|---|---|
+| [literalura](https://github.com/isaacoolibama/literalura) | Java · Spring Boot · PostgreSQL |
+| [forumhub](https://github.com/isaacoolibama/forumhub) | Java · Spring Security · JWT |
+| [conversor-de-moedas](https://github.com/isaacoolibama/conversor-de-moedas) | Java CLI |
+| [gcp-quiz](https://github.com/isaacoolibama/gcp-quiz) | React · Firebase |
+
+</details>
 
 ---
 
-## 🛠️ Stack
-
-<div align="center">
-
-<a href="https://skillicons.dev">
-<img alt="Java, Python, TypeScript, JavaScript, Rust, Spring, Node.js, React, Next.js, Electron, Tauri, PostgreSQL, Docker, Linux, Git, PowerShell" src="https://skillicons.dev/icons?i=java,python,ts,js,rust,spring,nodejs,react,nextjs,electron,tauri,postgres,docker,linux,git,powershell&theme=dark&perline=8" />
-</a>
-
-<br/><br/>
-
-![Oracle 19c](https://img.shields.io/badge/Oracle_19c-1E293B?style=flat-square&logo=oracle&logoColor=F80000)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-334155?style=flat-square)
-![Sankhya ERP](https://img.shields.io/badge/Sankhya_ERP-475569?style=flat-square)
-![WildFly](https://img.shields.io/badge/WildFly-1E293B?style=flat-square)
-![Maven](https://img.shields.io/badge/Maven-334155?style=flat-square&logo=apachemaven&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-1E293B?style=flat-square&logo=redis&logoColor=DC382D)
-![SQLite](https://img.shields.io/badge/SQLite-334155?style=flat-square&logo=sqlite&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-1E293B?style=flat-square&logo=nginx&logoColor=009639)
-![OCI](https://img.shields.io/badge/Oracle_Cloud-1E293B?style=flat-square&logo=oracle&logoColor=F80000)
-![Tailwind](https://img.shields.io/badge/Tailwind-334155?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
-![mTLS](https://img.shields.io/badge/mTLS_·_ICP--Brasil-1E293B?style=flat-square)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-2563EB?style=flat-square)
-
-</div>
-
-### Distribuição real de código
-
-> O cartão de linguagens do GitHub só enxerga repositórios públicos. Ao todo, considerando
-> públicos e privados, são **38 repositórios**.
-
----
-
-## 🎓 Formação
-
-- **Gestor de TI**
-- **Bacharelado em Administração**
-- **MBA em Gestão Estratégica de TI**
-- **Pós-Graduação em Ciência de Dados & Inteligência Artificial**
-- **Pós-Graduação em Engenharia de Dados**
-
-## 🏆 Certificações & Cursos de Especialização
-
-**🤖 Inteligência Artificial & Agentes Autônomos**
-
-- Nano Course em Agentes Autônomos (Agentic AI) — FIAP (2026)
-- Engenharia de Prompt e aplicação de LLMs em automação corporativa
-
-**☁️ Cloud & Banco de Dados**
-
-- Certificação OCI Foundations Associate — Oracle (2025)
-- Administração, tuning e consultas avançadas em Oracle Database e PostgreSQL
-- Oracle Next Education (ONE) — Oracle/Alura
-
-**💼 Gestão, Processos & ERP**
-
-- Especialização prática no ecossistema Sankhya ERP (customização, dicionário de dados, regras de negócio e bot de automação)
-- Mapeamento de processos de negócio, indicadores de desempenho (KPIs) e análise contábil/financeira
-- Melhoria de rotinas em todos os setores organizacionais, do operacional a diretoria
-
----
+### Stack
 
 <p align="center">
-<img alt="GitHub Streak" height="165" src="https://streak-stats.demolab.com/?user=isaacoolibama&theme=tokyonight&hide_border=true&background=0F172A&stroke=38BDF8&ring=38BDF8&fire=38BDF8" />
+  <a href="https://skillicons.dev">
+    <img alt="Stack" src="https://skillicons.dev/icons?i=java,python,ts,js,rust,spring,nodejs,react,nextjs,electron,tauri,postgres,docker,linux,git,powershell&theme=dark&perline=8" />
+  </a>
 </p>
 
 <p align="center">
-<sub>💡 Currículo completo em <a href="https://isaacoolibama.github.io"><b>isaacoolibama.github.io</b></a> · Código-fonte dos projetos privados disponível mediante conversa</sub>
+  <img alt="Oracle" src="https://img.shields.io/badge/Oracle_19c-061525?style=flat-square&logo=oracle&logoColor=F80000" />
+  <img alt="PL/SQL" src="https://img.shields.io/badge/PL%2FSQL-0F2A43?style=flat-square" />
+  <img alt="Sankhya" src="https://img.shields.io/badge/Sankhya_ERP-0F2A43?style=flat-square" />
+  <img alt="WildFly" src="https://img.shields.io/badge/WildFly-061525?style=flat-square" />
+  <img alt="OCI" src="https://img.shields.io/badge/Oracle_Cloud-061525?style=flat-square&logo=oracle&logoColor=F80000" />
+  <img alt="mTLS" src="https://img.shields.io/badge/mTLS_·_ICP--Brasil-0F2A43?style=flat-square" />
+  <img alt="Agentic AI" src="https://img.shields.io/badge/Agentic_AI-22C55E?style=flat-square&logoColor=061525" />
+</p>
+
+---
+
+### Formação & certificações
+
+- Gestor de TI · Bacharelado em Administração
+- MBA em Gestão Estratégica de TI
+- Pós em Ciência de Dados & IA · Pós em Engenharia de Dados
+- **OCI Foundations Associate** — Oracle (2025)
+- Nano Course em Agentes Autônomos (Agentic AI) — FIAP (2026)
+- Oracle Next Education (ONE) — Oracle / Alura
+
+---
+
+<p align="center">
+  <img alt="GitHub Streak" height="160" src="https://streak-stats.demolab.com/?user=isaacoolibama&theme=dark&hide_border=true&background=061525&stroke=22C55E&ring=22C55E&fire=22C55E&currStreakLabel=22C55E" />
+</p>
+
+<p align="center">
+  <sub>
+    Currículo completo em <a href="https://isaacoolibama.github.io"><b>isaacoolibama.github.io</b></a>
+    · código de projetos privados mediante conversa
+  </sub>
+</p>
+
+<p align="center">
+  <img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,100:061525&height=100&section=footer" />
 </p>
