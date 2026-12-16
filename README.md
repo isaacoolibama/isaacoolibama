@@ -42,13 +42,15 @@ Também sou **professor-conteudista** no Bacharelado em Sistemas de Informação
 <tr>
 <td width="50%" valign="top">
 
-#### [Navegador SNK](https://github.com/isaacoolibama/navegador-snk)
+#### [Navegador SNK](https://github.com/isaacoolibama/navegador-snk) · v1.2.0
 
 App desktop (Windows e Linux) para bases Sankhya: guias, login automático, Web Connection e atualização pelo GitHub. **By AgitCode.**
 
-`Electron` `TypeScript` `safeStorage`
+`Electron` `TypeScript` `safeStorage` `GPL-3.0`
 
-[Repositório](https://github.com/isaacoolibama/navegador-snk) · [Portfólio](https://isaacoolibama.github.io/#projetos)
+Menu unificado · destaque da guia ativa · overflow de guias · senhas no cofre do sistema · AppImage e NSIS.
+
+[Baixar v1.2.0](https://github.com/isaacoolibama/navegador-snk/releases/latest) · [Repositório](https://github.com/isaacoolibama/navegador-snk)
 
 </td>
 <td width="50%" valign="top">
@@ -91,24 +93,7 @@ Currículo online, cases e demos — identidade AgitCode.
 
 ### Estudos de caso (arquitetura aberta)
 
-<<<<<<< HEAD
-### 🧭 [Navegador SNK](https://github.com/isaacoolibama/navegador-snk) · v1.2.0
-
-App desktop gratuito (Windows e Linux) que reúne as **bases Sankhya** em guias, com login
-automático, Web Connection gerenciado e atualização pelo GitHub. By AgitCode.
-
-`Electron` `TypeScript` `Playwright` `GPL-3.0`
-
-**Destaques:** janela unificada com menu da barra · destaque configurável da guia ativa ·
-overflow de guias · senhas no cofre do sistema · AppImage e instalador NSIS.
-
-🔗 **[Baixar a versão 1.2.0](https://github.com/isaacoolibama/navegador-snk/releases/latest)** ·
-[repositório](https://github.com/isaacoolibama/navegador-snk)
-
-### ⛰️ [Resistência — Hub de Liderança](https://conferencia-resistencia.vercel.app/)
-=======
 > A maior parte do que entrego é software interno. Estes repositórios mostram **decisões técnicas** de sistemas em produção — sem o código proprietário.
->>>>>>> 1114d44 (Alinha o profile à marca AgitCode e destaca o que está no ar.)
 
 <table>
 <tr>
@@ -159,17 +144,10 @@ Alertas por canais independentes e renovação automática de certificados.
 
 | Projeto | Descrição |
 |---|---|
-<<<<<<< HEAD
-| [**navegador-snk**](https://github.com/isaacoolibama/navegador-snk) | Navegador de bases Sankhya com login automático — Electron, TypeScript, Windows e Linux |
-| [**WinLean**](https://github.com/isaacoolibama/WinLean) | Debloat, privacidade e performance para Windows 10/11. TUI em Rust (ratatui), rollback por *journal* JSON, PT/EN |
-| [**anydesk-reset**](https://github.com/isaacoolibama/anydesk-reset) | Ferramenta gratuita para resetar a identidade (ID) do AnyDesk no Windows |
-| [**system-info-tool**](https://github.com/isaacoolibama/system-info-tool) | Coleta de informações de sistema Windows em PowerShell |
-=======
 | [**navegador-snk**](https://github.com/isaacoolibama/navegador-snk) | Navegador de bases Sankhya com login automático — AgitCode |
 | [**WinLean**](https://github.com/isaacoolibama/WinLean) | Debloat, privacidade e performance no Windows 10/11 (Rust TUI) |
 | [**system-info-tool**](https://github.com/isaacoolibama/system-info-tool) | Coleta de informações de sistema Windows (PowerShell) |
 | [**anydesk-reset**](https://github.com/isaacoolibama/anydesk-reset) | Reset da identidade (ID) do AnyDesk no Windows |
->>>>>>> 1114d44 (Alinha o profile à marca AgitCode e destaca o que está no ar.)
 | [**isaacoolibama.github.io**](https://github.com/isaacoolibama/isaacoolibama.github.io) | Portfólio e currículo |
 
 <details>
