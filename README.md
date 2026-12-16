@@ -101,6 +101,19 @@ expired` detectado e renovado via SSH.
 
 ## 🌐 No ar
 
+### 🧭 [Navegador SNK](https://github.com/isaacoolibama/navegador-snk) · v1.2.0
+
+App desktop gratuito (Windows e Linux) que reúne as **bases Sankhya** em guias, com login
+automático, Web Connection gerenciado e atualização pelo GitHub. By AgitCode.
+
+`Electron` `TypeScript` `Playwright` `GPL-3.0`
+
+**Destaques:** janela unificada com menu da barra · destaque configurável da guia ativa ·
+overflow de guias · senhas no cofre do sistema · AppImage e instalador NSIS.
+
+🔗 **[Baixar a versão 1.2.0](https://github.com/isaacoolibama/navegador-snk/releases/latest)** ·
+[repositório](https://github.com/isaacoolibama/navegador-snk)
+
 ### ⛰️ [Resistência — Hub de Liderança](https://conferencia-resistencia.vercel.app/)
 
 Plataforma devocional de uma conferência, com **111 dias de conteúdo** distribuídos em quatro
@@ -185,6 +198,7 @@ do add-on rodando no navegador com dados fictícios · repositório privado
 
 | Projeto | Descrição |
 |---|---|
+| [**navegador-snk**](https://github.com/isaacoolibama/navegador-snk) | Navegador de bases Sankhya com login automático — Electron, TypeScript, Windows e Linux |
 | [**WinLean**](https://github.com/isaacoolibama/WinLean) | Debloat, privacidade e performance para Windows 10/11. TUI em Rust (ratatui), rollback por *journal* JSON, PT/EN |
 | [**anydesk-reset**](https://github.com/isaacoolibama/anydesk-reset) | Ferramenta gratuita para resetar a identidade (ID) do AnyDesk no Windows |
 | [**system-info-tool**](https://github.com/isaacoolibama/system-info-tool) | Coleta de informações de sistema Windows em PowerShell |
